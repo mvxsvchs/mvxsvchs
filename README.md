@@ -1,63 +1,28 @@
-# Hey, ich bin Maximilian 👋
+# Hey, ich bin Maximilian Joppien 👋
 
-**Frontend Developer · Full-Stack Enthusiast · Tech & Gaming**
+**Technical Solutions Engineer · Frontend · API-Integration**
 
-Ich entwickle moderne Webanwendungen und probiere gerne neue Technologien aus.
-Mein Fokus liegt aktuell auf **React, TypeScript und modernen Web-Stacks**.
+Bei der **Consurio AG** passe ich die Oberfläche von Dialfire an die Abläufe unserer Kunden an und entwickle Schnittstellen. Dafür kläre ich Anforderungen direkt mit den Kunden, setze sie um und helfe bei technischen Fragen im laufenden Betrieb.
 
-Ich mag sauberen Code, gute User Interfaces und Projekte, bei denen am Ende auch wirklich etwas funktioniert. 🚀
+[Portfolio](https://joppien.dev/maximilian/) · [LinkedIn](https://www.linkedin.com/in/maximilian-joppien-5b784b287/)
 
----
+## Woran ich arbeite
 
-## 🧑‍💻 About Me
+- **Frontend:** kundenspezifische Oberflächen für Contact-Center-Software, privat vor allem mit React, TypeScript und Vite.
+- **Schnittstellen:** Systeme über REST-APIs verbinden und wiederkehrende Abläufe automatisieren.
+- **Technische Beratung und Support:** Anforderungen aufnehmen, Fehler eingrenzen und Lösungen dokumentieren.
+- **Weitere Themen:** SEO und GEO sowie Passwortmanagement mit Keeper.
 
-* 💻 Fokus auf **Frontend & Web Development**
-* ⚛️ Aktuell viel mit **React, TypeScript & Vite**
-* 🔧 Backend-Erfahrung mit **FastAPI, Node.js & PostgreSQL**
-* 📱 Interesse an **Android Development mit Kotlin**
-* 📊 Erfahrung mit **Qlik Sense Extensions & Data Visualization**
-* 🎮 Neben Code gerne in **Games** unterwegs
+## Projekte
 
----
+- **[QuizBuster](https://github.com/mvxsvchs/QuizBuster)**: Quiz-App mit Kategorien, Profilen, Erfolgen und Bestenliste. Gebaut mit React, TypeScript, FastAPI und PostgreSQL.
+- **neo-kpi**: Qlik-Sense-Erweiterung mit Vergleichswerten, Schwellenwerten und Drilldown. Mein Abschlussprojekt in der Ausbildung zum Fachinformatiker für Anwendungsentwicklung bei Transact.
 
-## 🛠️ Tech Stack
+## Technologien
 
-**Frontend**
-
-`React` `TypeScript` `Vite` `HTML` `CSS`
-
-**Backend**
-
-`FastAPI` `Node.js` `Python` `PostgreSQL`
-
-**Mobile**
-
-`Kotlin` `Android`
-
-**Tools**
-
-`Git` `GitHub` `WebStorm` `IntelliJ IDEA` `PyCharm`
-
----
-
-## 🚀 Featured Project
-
-### 🎯 QuizBuster
-
-Eine moderne Quiz-Anwendung mit React und TypeScript.
-
-**Frontend:** React · TypeScript · Vite
-**Backend:** FastAPI · PostgreSQL
-
-→ [View Repository](https://github.com/mvxsvchs/QuizBuster)
-
----
-
-## 📫 Get in touch
-
-💼 [LinkedIn](https://www.linkedin.com/in/maximilian-joppien-5b784b287/)
-
----
+**Frontend:** `React` `TypeScript` `JavaScript` `Vite` `HTML` `CSS`  
+**Backend & Integration:** `Python` `FastAPI` `Node.js` `PostgreSQL` `REST`  
+**Mobile & Datenvisualisierung:** `Kotlin` `Android` `Qlik Sense`
 
 <p align="center">
   <sub>Built with ☕ and probably too much debugging.</sub>
