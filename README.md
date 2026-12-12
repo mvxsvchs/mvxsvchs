@@ -2,7 +2,7 @@
 
 **Technical Solutions Engineer · Frontend · API-Integration**
 
-Bei der **Consurio AG** passe ich die Oberfläche von Dialfire an die Abläufe unserer Kunden an und entwickle Schnittstellen. Dafür kläre ich Anforderungen direkt mit den Kunden, setze sie um und helfe bei technischen Fragen im laufenden Betrieb.
+Bei der **consurio AG** passe ich die Oberfläche von Dialfire an die Abläufe unserer Kunden an und entwickle Schnittstellen. Dafür kläre ich Anforderungen direkt mit den Kunden, setze sie um und helfe bei technischen Fragen im laufenden Betrieb.
 
 [Portfolio](https://joppien.dev/maximilian/) · [LinkedIn](https://www.linkedin.com/in/maximilian-joppien-5b784b287/)
 
